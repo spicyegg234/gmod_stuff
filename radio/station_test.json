@@ -1,0 +1,13 @@
+{
+  "station_name": "Test AM",
+  "total_tracks": 1,
+  "tracks": [
+    {
+      "index": 1,
+      "title": "If You See Me Use Ubuntu (Too Late I've Already Deleted Windows)",
+      "artist": "Sabaudia",
+      "album": "",
+      "url": "https://raw.githubusercontent.com/spicyegg234/gmod_stuff/main/radio/station_test/if%20you%20see%20me%20use%20ubuntu.mp3"
+    }
+  ]
+}
